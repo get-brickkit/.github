@@ -53,7 +53,7 @@ bunx @brickkit/cli new my-app
 | Project | What it is |
 | --- | --- |
 | [**brick**](https://github.com/get-brickkit/brick) | The framework and its CLI: services, validated actions, CRUD, events, schedules, workflows and a typed client. |
-| [**uptime-kit**](https://github.com/get-brickkit/uptime-kit) | A self-hosted uptime monitor with alerts and public status pages, built with Brick. [uptime.brickkit.dev](https://uptime.brickkit.dev) |
+| [**wakebird**](https://github.com/get-brickkit/wakebird) | A self-hosted uptime monitor with alerts and public status pages, built with Brick. [wakebird.dev](https://wakebird.dev) |
 | [**ui**](https://github.com/get-brickkit/ui) | Components for observability, devops and internal tools, for React and Effect. [ui.brickkit.dev](https://ui.brickkit.dev) |
 | [**plaq**](https://github.com/get-brickkit/plaq) | Renders code to a PNG, in Brick's style or any ray.so theme. One Rust binary, no browser. [plaq.brickkit.dev](https://plaq.brickkit.dev) |
 | [**evals**](https://github.com/get-brickkit/evals) | Reproducible evals for coding agents on real repos, with every run and grade published. |
